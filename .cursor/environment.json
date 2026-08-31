@@ -1,0 +1,19 @@
+{
+  "name": "Albalad Market (Flask + Next.js)",
+  "user": "ubuntu",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "backend",
+      "command": "cd backend && source venv/bin/activate && python run.py"
+    },
+    {
+      "name": "frontend",
+      "command": "npm run dev"
+    }
+  ],
+  "ports": [
+    { "name": "frontend", "port": 3000 },
+    { "name": "backend", "port": 5001 }
+  ]
+}
